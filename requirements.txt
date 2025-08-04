@@ -1,0 +1,9 @@
+numpy 
+pandas
+matplotlib
+streamlit
+requests
+pillow
+tqdm
+ipykernel
+tensoeflow
